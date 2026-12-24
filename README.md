@@ -1,6 +1,6 @@
 # Logistics & Fleet Intelligence: Snowflake + dbt Analytics Pipeline
 
-> **Live Executive SLA Dashboard:** [https://Rishi2000000.github.io/demos/logistics-analytics-pipeline/](https://Rishi2000000.github.io/demos/logistics-analytics-pipeline/)
+> **Live Executive SLA Dashboard:** [https://rishi2000000.github.io/logistics-analytics-pipeline/](https://rishi2000000.github.io/logistics-analytics-pipeline/)
 
 Medallion analytics engineering platform (**RAW -> STAGING -> MARTS**) built with **Snowflake, dbt Core, Python, SQL, and GitHub Actions CI**, modeling **9,994 shipments** across **5,009 orders**.
 
