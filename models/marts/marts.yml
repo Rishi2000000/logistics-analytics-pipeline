@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: fct_deliveries
+    description: "Gold-layer delivery fact table with SLA breach flags, delay days, and unit profitability."
+    columns:
+      - name: row_id
+        tests:
+          - unique
+          - not_null
+      - name: order_id
+        tests:
+          - not_null
+      - name: shipping_days
+        tests:
+          - not_null
+      - name: sla_status
+        tests:
+          - accepted_values:
+              values: ['Within SLA', 'SLA Breached']
+
+  - name: dim_customer
+    description: "Customer dimension aggregating lifetime GMV, order frequency, and SLA compliance."
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_date
+    description: "Order calendar dimension supporting fiscal and weekday/weekend SLA rollups."
+    columns:
+      - name: date_day
+        tests:
+          - unique
+          - not_null

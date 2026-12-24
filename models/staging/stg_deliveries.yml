@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: stg_deliveries
+    description: "Cleansed and typed Silver-tier staging view of delivery operations with calculated SLA compliance."
+    columns:
+      - name: row_id
+        description: "Primary key for each delivery line item."
+        tests:
+          - unique
+          - not_null
+
+      - name: order_id
+        description: "Identifier for the parent order."
+        tests:
+          - not_null
+
+      - name: order_date
+        description: "Date the order was placed."
+        tests:
+          - not_null
+
+      - name: ship_date
+        description: "Date the order was shipped from the hub."
+        tests:
+          - not_null
+
+      - name: ship_mode
+        description: "Selected shipping tier."
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Standard Class', 'Second Class', 'First Class', 'Same Day']
+
+      - name: shipping_days
+        description: "Lead time in days from order placement to shipment."
+        tests:
+          - not_null
+
+      - name: is_sla_breached
+        description: "Boolean flag: true if shipping days exceeded tier SLA."
+        tests:
+          - not_null
+
+      - name: sla_status
+        description: "Human-readable SLA status ('Within SLA' or 'SLA Breached')."
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Within SLA', 'SLA Breached']

@@ -1,0 +1,70 @@
+{
+  "total_shipments": 9994,
+  "unique_orders": 5009,
+  "sla_breached_count": 3272,
+  "sla_compliance_pct": 67.26,
+  "avg_shipping_days": 3.96,
+  "total_gmv": 2297200.86,
+  "total_profit": 286397.02,
+  "negative_shipping_days_test": "PASS (0 violations)",
+  "by_ship_mode": [
+    {
+      "ship_mode": "Standard Class",
+      "shipments": 5968,
+      "avg_lead_days": 5.01,
+      "sla_compliance_pct": 69.44,
+      "gmv": 1358215.74
+    },
+    {
+      "ship_mode": "Second Class",
+      "shipments": 1945,
+      "avg_lead_days": 3.24,
+      "sla_compliance_pct": 58.87,
+      "gmv": 459193.57
+    },
+    {
+      "ship_mode": "First Class",
+      "shipments": 1538,
+      "avg_lead_days": 2.18,
+      "sla_compliance_pct": 59.43,
+      "gmv": 351428.42
+    },
+    {
+      "ship_mode": "Same Day",
+      "shipments": 543,
+      "avg_lead_days": 0.04,
+      "sla_compliance_pct": 95.58,
+      "gmv": 128363.13
+    }
+  ],
+  "by_region": [
+    {
+      "region": "West",
+      "shipments": 3203,
+      "sla_compliance_pct": 67.28,
+      "total_profit": 108418.45,
+      "total_gmv": 725457.82
+    },
+    {
+      "region": "East",
+      "shipments": 2848,
+      "sla_compliance_pct": 68.12,
+      "total_profit": 91522.78,
+      "total_gmv": 678781.24
+    },
+    {
+      "region": "Central",
+      "shipments": 2323,
+      "sla_compliance_pct": 64.79,
+      "total_profit": 39706.36,
+      "total_gmv": 501239.89
+    },
+    {
+      "region": "South",
+      "shipments": 1620,
+      "sla_compliance_pct": 69.26,
+      "total_profit": 46749.43,
+      "total_gmv": 391721.91
+    }
+  ]
+}

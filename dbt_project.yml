@@ -1,0 +1,27 @@
+name: 'logistics_analytics'
+version: '1.0.0'
+config-version: 2
+
+# Profile name in profiles.yml
+profile: 'logistics_snowflake'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Materialization strategy: Medallion Architecture
+models:
+  logistics_analytics:
+    staging:
+      +schema: STAGING
+      +materialized: view        # Staging models are lightweight views (always fresh)
+    marts:
+      +schema: MARTS
+      +materialized: table       # Mart models are physical tables (optimized for BI queries)

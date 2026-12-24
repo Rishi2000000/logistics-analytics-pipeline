@@ -1,0 +1,27 @@
+# Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets & Local Configurations
+.env
+profiles.yml
+
+# Data & Dumps
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# dbt Artifacts
+target/
+dbt_packages/
+logs/
+
+# OS / Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

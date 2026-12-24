@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    database: LOGISTICS_DB
+    schema: RAW
+    description: "Raw ingested delivery and orders data from source systems."
+    tables:
+      - name: raw_deliveries
+        description: "Raw delivery, customer, and shipping records loaded from source CSV."
+        columns:
+          - name: row_id
+            description: "Surrogate key for the raw line item."
+          - name: order_id
+            description: "Unique identifier for the customer order."
+          - name: order_date
+            description: "Raw date when the order was placed."
+          - name: ship_date
+            description: "Raw date when the order was shipped."
+          - name: ship_mode
+            description: "Shipping class (Standard Class, Second Class, First Class, Same Day)."
